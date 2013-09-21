@@ -25,9 +25,10 @@ except CustomException, (instance):
 
 
 Diagram Showing All Exceptions
-------------------------------
+==============================
+![Exception Diagram](http://3.bp.blogspot.com/-pCvF9Sfkeys/UZJRPKemWdI/AAAAAAAAMFE/xCSvGs3IqZA/s1600/built-in_exceptions.png)
 http://3.bp.blogspot.com/-pCvF9Sfkeys/UZJRPKemWdI/AAAAAAAAMFE/xCSvGs3IqZA/s1600/built-in_exceptions.png 
 
 Python Official Docs
---------------------
+====================
 http://docs.python.org/3/library/exceptions.html 
