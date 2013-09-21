@@ -1,3 +1,9 @@
+Some Simple Rules
+-----------------
+1. Custom Exceptions are always made by inheriting from Exception.
+2. If the custom exception is of an error-type, suffix name with 'Error'.
+
+
 Custom Exceptions
 =================
 
