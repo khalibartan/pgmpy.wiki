@@ -1,0 +1,1 @@
+http://docs.scipy.org/doc/numpy/user/basics.subclassing.html
