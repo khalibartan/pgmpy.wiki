@@ -1,3 +1,1 @@
-Sphinx Version: 1.1.3
-
-For building run ```make html```
+http://raxcloud.blogspot.in/2013/02/documenting-python-code-using-sphinx.html
