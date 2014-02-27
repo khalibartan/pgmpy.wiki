@@ -1,13 +1,13 @@
 ###Introduction###
-Probabilistic graphical model is a model for which a graph denotes the conditional dependence structure between random variables. They are commonly used in probability theory, statistics—particularly Bayesian statistics and machine learning.  
-pgmpy is a Python library to implement Probabilistic Graphical Models (PGM) and related algorithms. The main focus is on providing a consistent API and flexible approach to its implementation. This is the first time 
+Probabilistic Graphical Models (PGM) use graphs to denote the conditional dependence structure between random variables. They are most commonly used in probability theory, statistics (particularly Bayesian statistics) and machine learning.  
+
+pgmpy is a Python library to implement Probabilistic Graphical Models and related algorithms. The main focus is on providing a consistent API and flexible approach to its implementation. This is the first time 
 pgmpy is applying for GSoC under the Python Software Foundation's umbrella.  
 
 ###Want to get involved?###
 If you're interested in participating in GSoC 2014 as a student, mentor, or interested community member, you should join the pgmpy's mailing list: http://googlegroupsjsdj;laj??? and post any questions, comments, etc. to pgmpy@googlegroups.com
 
-In addition you may be able to find us on IRC at #pgmpy on irc.freenode.org.  If no one is available to answer your question, please be patient and post it to the mailing list as well.  
-
+Additionally, you can find us on IRC at #pgmpy on irc.freenode.org.  If no one is available to answer your question, please be patient and post it to the mailing list as well.  
 
 
 ###Getting Started###
@@ -89,31 +89,34 @@ active_trail = student.is_active_trail('grade', 'intel')
 ###Ideas###
 
 ####1. Tutorials and examples for pgmpy and pgmpy_viz####
-Currently there are no tutorials for pgmpy, making it very difficult for beginners to get acquainted with the library. You are expected to write tutorials explaining how to use the library and screencasts for pgmpy_viz.<><><shikhar<><><>
+Currently there are no tutorials for the pgmpy library, making it very difficult for beginners to get acquainted with it. You are expected to write tutorials explaining how to use the library and record screencasts for pgmpy_viz.  
 
 __Difficulty level:__ Easy  
 __Skills required:__ Basic understanding of PGM  
 
 ####2. Parsing from and writing to standard PGM file formats####
-There are various standard file formats for representing the PGM data. [Here](https://github.com/pgmpy/pgmpy/issues/65 )  is a list of some of these formats. pgmpy needs functionality to read networks from and write networks to these standard file formats. Currently only ProbModelXML is supported. pgmpy is using [lxml] (http://lxml.de) for XML formats and we plan to use [pyparsing] (http://pyparsing.wikispaces.com/) for non XML formats.  
+There are various standard file formats for representing the PGM data. [Here](https://github.com/pgmpy/pgmpy/issues/65 )  is a list of some of these formats. pgmpy needs functionality to read networks from and write networks to these standard file formats. 
+Currently only ProbModelXML is supported. pgmpy uses [lxml] (http://lxml.de) for XML formats and we plan to use [pyparsing] (http://pyparsing.wikispaces.com/) for non XML formats.  
 
 __Difficulty level:__ Medium  
 __Skills required:__ Intermediate python  
 
 ####3. Adding features to pgmpy_viz####
-pgmpy_viz is a browser-based application that runs pgmpy in the back-end. It allows the user to create and visualize graphical models. pgmpy_viz is currently using django. Since pgmpy_viz doesn't need much functionalities of  a it <><>shikhar likhega<><> needs to be ported to flask. Currently we have functionality for creating models and we need to add features for analysing the model.  
+pgmpy_viz is a browser-based application that runs pgmpy in the back-end. It allows the user to create and visualize graphical models. pgmpy_viz is currently using Django. Django, however, has a lot of features that will not be needed in our project. Therefore, the project needs to be ported to Flask. 
+Currently, we have functionality for creating models and we need to add features for analysing the models.  
 
 __Difficulty level:__ Medium  
 __Skills required:__ HTML5, CSS, JavaScript, Flask  
 
 ####4. Implementing Markov Networks####
-Two common branches of graphical representation of distributions are Bayesian networks(DAGs) and Markov networks(Undirected graphs, may be cyclic). Since Markov networks are cyclic they can represent cyclic dependencies which Bayesian networks cannot. Currently, pgmpy supports Bayesian Networks. Further support for implementing Markov Networks is required.  
+There are two common branches of graphical representation of distributions. They are Bayesian networks(DAGs) and Markov networks(Undirected graphs which may be cyclic). Since, Markov networks may be cyclic, they can be used to represent cyclic dependencies. Bayesian networks cannot be used to do so. 
+Currently, pgmpy supports Bayesian Networks. Further support for implementing Markov Networks is required.  
 
 __Difficulty level:__ Hard  
 __Skills required:__ Good understanding of Markov Networks, Intermediate python, Cython
 
 ####5. Implementing Algorithms:####
-Implementing various [algorithms](https://github.com/pgmpy/pgmpy/wiki/Basic-algorithms-to-be-implemented). <><><shikhar<><><>
+PGM involves many theorems and algorithms such as Belief-Propogation, Variable Elimination etc. The library will eventually implement every PGM algorithm. The current proposed set of algorithms to be implemented are [algorithms](https://github.com/pgmpy/pgmpy/wiki/Basic-algorithms-to-be-implemented). 
 
 __Difficulty level:__ Hard  
 __Skills required:__ Good understanding of PGM. Intermediate python, Cython
@@ -124,7 +127,7 @@ If you have any interesting ideas please discuss it over mailing list.
 
 
 ###Interested students###
-If you are interested in participating in gsoc with pgmpy please mail your project Kjlj;l?? to the mailing list and add your name to this list below. 
+If you are interested in participating in GSoC with pgmpy, please introduce yourself on the mailing list and add your name to this list below. 
 
 __Name__ | __Project__
 ---------|-------------
