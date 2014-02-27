@@ -5,10 +5,9 @@ pgmpy is a Python library to implement Probabilistic Graphical Models and relate
 pgmpy is applying for GSoC under the Python Software Foundation's umbrella.  
 
 ###Want to get involved?###
-If you're interested in participating in GSoC 2014 as a student, mentor, or interested community member, you should join the pgmpy's mailing list: http://googlegroupsjsdj;laj??? and post any questions, comments, etc. to pgmpy@googlegroups.com
+If you're interested in participating in GSoC 2014 as a student, mentor, or interested community member, you should join the pgmpy's [mailing list] (https://groups.google.com/forum/#!forum/pgmpy) and post any questions, comments, etc. to pgmpy@googlegroups.com
 
 Additionally, you can find us on IRC at #pgmpy on irc.freenode.org.  If no one is available to answer your question, please be patient and post it to the mailing list as well.  
-
 
 ###Getting Started###
 Reference book for PGM: [Probabilistic Graphical Models - Principles and Techniques](http://www.amazon.in/Probabilistic-Graphical-Models-Principles-Computation/dp/0262013193)
