@@ -7,6 +7,11 @@ pgmpy is applying for GSoC under the Python Software Foundation's umbrella.
 ###Want to get involved?###
 If you're interested in participating in GSoC 2014 as a student, mentor, or interested community member, you should join the pgmpy's [mailing list] (https://groups.google.com/forum/#!forum/pgmpy) and post any questions, comments, etc. to pgmpy@googlegroups.com
 
+You can also contact the mentors with your ideas.  
+Anavil Tripathi: anaviltripathi@gmail.com  
+Shikhar Nigam: snigam3112@gmail.com  
+Soumya Kundu: samkent.1729@gmail.com  
+
 Additionally, you can find us on IRC at #pgmpy on irc.freenode.org.  If no one is available to answer your question, please be patient and post it to the mailing list as well.  
 
 ###Getting Started###
