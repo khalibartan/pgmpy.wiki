@@ -93,9 +93,10 @@ active_trail = student.is_active_trail('grade', 'intel')
 ###Ideas###
 
 ####1. Parsing from and writing to standard PGM file formats####
-There are various standard file formats for representing the PGM data. [Here](https://github.com/pgmpy/pgmpy/issues/65 )  is a list of some of these formats. pgmpy needs functionality to read networks from and write networks to these standard file formats. 
+There are various standard file formats for representing the PGM data. PGM data basically consists of a Graph, a table corresponding to each node and a few other attributes of the Graph. [Here](https://github.com/pgmpy/pgmpy/issues/65 )  is a list of some of these formats. pgmpy needs functionality to read networks from and write networks to these standard file formats. 
 Currently only __ProbModelXML__ is supported. pgmpy uses [lxml] (http://lxml.de) for XML formats and we plan to use [pyparsing] (http://pyparsing.wikispaces.com/) for non XML formats.  
 
+__Expected Outcome:__ You are expected to choose at least one file format from the above list and write a sub-module which enables &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; pgmpy to read from and write to the same format.  
 __Difficulty level:__ Medium  
 __PGM knowledge required:__ Basic knowledge about representation of PGM models.  
 __Skills required:__ Intermediate python  
@@ -110,6 +111,7 @@ This project needs you to add:
 * Options for inference from networks.
 * Porting pgmpy_viz from Django to Flask.
 
+__Expected Outcome:__ You are expected to design a Flask based web application which would enable the user to visualize the &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; outcomes of analysis of the network.  
 __Difficulty level:__ Medium  
 __PGM knowledge required:__ None  
 __Skills required:__ HTML5, CSS, JavaScript, Flask  
@@ -117,8 +119,13 @@ __Potential Mentor(s):__ Soumya Kundu
 
 ####3. Implementing Markov Networks####
 There are two common branches of graphical representation of distributions. They are Bayesian networks(Directed Acyclic Graphs) and Markov networks(Undirected graphs which may be cyclic). 
-Currently, pgmpy supports Bayesian Networks. Further support for Markov Networks needs to be implemented.  
+Currently, pgmpy supports Bayesian Networks.  
+The following features for Markov Networks need to be implemented:
+* Create and edit Markov Networks.
+* Finding reduced Markov Networks.
+* Finding independencies in Markov Networks.
 
+__Expected Outcome:__ You are expected to write a sub-module implementing the above listed features.  
 __Difficulty level:__ Hard  
 __PGM knowledge required:__ Good understanding of Markov Networks  
 __Skills required:__ Intermediate python, Cython  
@@ -127,6 +134,7 @@ __Potential Mentor(s):__ Anavil Tripathi
 ####4. Implementing Algorithms:####
 PGM involves many theorems and algorithms such as Belief-Propagation, Variable Elimination etc. The library will eventually implement every PGM algorithm. [Here](https://github.com/pgmpy/pgmpy/wiki/Basic-algorithms-to-be-implemented) is the proposed set of algorithms to be implemented.
 
+__Expected Outcome:__ You are expected to select at least one algorithm from the list and implement it.  
 __Difficulty level:__ Hard  
 __PGM knowledge required:__ Good understanding of PGM  
 __Skills required:__ Intermediate python, Cython  
