@@ -92,42 +92,48 @@ active_trail = student.is_active_trail('grade', 'intel')
 
 ###Ideas###
 
-####1. Tutorials and examples for pgmpy and pgmpy_viz####
-Currently there are no tutorials for the pgmpy library, making it very difficult for beginners to get acquainted with it. You are expected to write tutorials explaining how to use the library and record screencasts for pgmpy_viz.  
-
-__Difficulty level:__ Easy  
-__Skills required:__ Basic understanding of PGM  
-
-####2. Parsing from and writing to standard PGM file formats####
+####1. Parsing from and writing to standard PGM file formats####
 There are various standard file formats for representing the PGM data. [Here](https://github.com/pgmpy/pgmpy/issues/65 )  is a list of some of these formats. pgmpy needs functionality to read networks from and write networks to these standard file formats. 
-Currently only ProbModelXML is supported. pgmpy uses [lxml] (http://lxml.de) for XML formats and we plan to use [pyparsing] (http://pyparsing.wikispaces.com/) for non XML formats.  
+Currently only __ProbModelXML__ is supported. pgmpy uses [lxml] (http://lxml.de) for XML formats and we plan to use [pyparsing] (http://pyparsing.wikispaces.com/) for non XML formats.  
 
 __Difficulty level:__ Medium  
+__PGM knowledge required:__ Basic knowledge about representation of PGM models.  
 __Skills required:__ Intermediate python  
+__Potential Mentor(s):__ Shikhar Nigam  
 
-####3. Adding features to pgmpy_viz####
-pgmpy_viz is a browser-based application that runs pgmpy in the back-end. It allows the user to create and visualize graphical models. pgmpy_viz is currently using Django. Django, however, has a lot of features that will not be needed in our project. Therefore, the project needs to be ported to Flask. 
-Currently, we have functionality for creating models and we need to add features for analysing the models.  
+####2. Adding features to pgmpy_viz####
+pgmpy_viz is a web application for creating and visualizing graphical models that runs pgmpy in the back-end. It uses cytoscape.js in the front-end for manipulation of the networks. 
+For reference to a similar application you can look at  [SamIam] (http://reasoning.cs.ucla.edu/samiam/).  
+
+This project needs you to add:
+* Network validation before posting data to the server.
+* Options for inference from networks.
+* Porting pgmpy_viz from Django to Flask.
 
 __Difficulty level:__ Medium  
+__PGM knowledge required:__ None  
 __Skills required:__ HTML5, CSS, JavaScript, Flask  
+__Potential Mentor(s):__ Soumya Kundu  
 
-####4. Implementing Markov Networks####
-There are two common branches of graphical representation of distributions. They are Bayesian networks(DAGs) and Markov networks(Undirected graphs which may be cyclic). Since, Markov networks may be cyclic, they can be used to represent cyclic dependencies. Bayesian networks cannot be used to do so. 
-Currently, pgmpy supports Bayesian Networks. Further support for implementing Markov Networks is required.  
-
-__Difficulty level:__ Hard  
-__Skills required:__ Good understanding of Markov Networks, Intermediate python, Cython
-
-####5. Implementing Algorithms:####
-PGM involves many theorems and algorithms such as Belief-Propogation, Variable Elimination etc. The library will eventually implement every PGM algorithm. The current proposed set of algorithms to be implemented are [algorithms](https://github.com/pgmpy/pgmpy/wiki/Basic-algorithms-to-be-implemented). 
+####3. Implementing Markov Networks####
+There are two common branches of graphical representation of distributions. They are Bayesian networks(Directed Acyclic Graphs) and Markov networks(Undirected graphs which may be cyclic). 
+Currently, pgmpy supports Bayesian Networks. Further support for Markov Networks needs to be implemented.  
 
 __Difficulty level:__ Hard  
-__Skills required:__ Good understanding of PGM. Intermediate python, Cython
+__PGM knowledge required:__ Good understanding of Markov Networks  
+__Skills required:__ Intermediate python, Cython  
+__Potential Mentor(s):__ Anavil Tripathi  
 
+####4. Implementing Algorithms:####
+PGM involves many theorems and algorithms such as Belief-Propagation, Variable Elimination etc. The library will eventually implement every PGM algorithm. [Here](https://github.com/pgmpy/pgmpy/wiki/Basic-algorithms-to-be-implemented) is the proposed set of algorithms to be implemented.
 
-####6. Blue Sky Project####
-If you have any interesting ideas please discuss it over mailing list. 
+__Difficulty level:__ Hard  
+__PGM knowledge required:__ Good understanding of PGM  
+__Skills required:__ Intermediate python, Cython  
+__Potential Mentor(s):__ Shikhar Nigam  
+
+####5. Blue Sky Project####
+If you have any interesting ideas please discuss it over the mailing list. 
 
 
 ###Interested students###
