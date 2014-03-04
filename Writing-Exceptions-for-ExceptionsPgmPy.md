@@ -25,7 +25,3 @@ try:
 except CustomException, (instance):
     print "Caught: " + instance.parameter
 ```
-
-Python Official Docs
-====================
-http://docs.python.org/3/library/exceptions.html 
