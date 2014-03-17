@@ -145,6 +145,8 @@ If you have any interesting ideas please discuss it over the mailing list.
 ###Interested students###
 If you are interested in participating in GSoC with pgmpy, please introduce yourself on the mailing list and add your name to this list below. 
 
-__Name__ | __Project__
----------|-------------
-MyName   |ProjectName
+__Name__       |     __Project__
+-------------- |------------------
+MyName         |     ProjectName
+
+Jaspreet Singh       Parsing from and writing to standard PGM file formats
