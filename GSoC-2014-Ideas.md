@@ -147,6 +147,5 @@ If you are interested in participating in GSoC with pgmpy, please introduce your
 
 __Name__       |     __Project__
 -------------- |------------------
-MyName         |     ProjectName
-
-Jaspreet Singh       Parsing from and writing to standard PGM file formats
+Jaspreet Singh |     Parsing from and writing to standard PGM file formats
+       
