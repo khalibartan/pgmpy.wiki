@@ -46,3 +46,18 @@ Shashank Garg (garg.shashank.5@gmail.com)
 
 ##### Difficulty:
 Moderate
+
+### Adding more tests to pgmpy
+Some of the parts of code in pgmpy doesn't have any tests right now. This task would be for improving the test coverage.
+
+##### Expected Outcome:
+Improve the test coverage
+
+##### Skills Required:
+Python, unit tests
+
+##### Potential Mentor:
+Ankur Ankan (ankurankan@gmail.com)
+
+##### Difficulty:
+Easy
